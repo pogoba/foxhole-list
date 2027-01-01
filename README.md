@@ -29,6 +29,7 @@ Another list (without focus on open-source) is at [pickles976/FoxholeProjects](h
   - [foxholestuff.com](https://www.foxholestuff.com/) - facility and factory cost calculator
   - [Foxhole Logi Calculator](https://nicolasbarlogis.github.io/foxhole-logi-calculator/) ([src](https://github.com/NicolasBarlogis/foxhole-logi-calculator)) - factory order calculator (from french KGG)
   - [Facility Calculator](https://mrbazlow.github.io/CalcSite/) ([src](https://github.com/MrBazlow/CalcSite)): Bazlows facility input/output calculator
+  - [GameWikiHub Soldier Supplies planner](https://foxhole.gamewikihub.com/logistics/scrap-to-frontline/#delivery) - converts a shirt request and stock on hand into factory orders and truckloads for either faction (1.68)
 
 - artillery calculartors
   - [foxhole-artillery-calc](https://earthgrazer.github.io/foxhole-artillery-calc/) ([src](https://github.com/earthgrazer/foxhole-artillery-calc)) - detailed artillery calculator
